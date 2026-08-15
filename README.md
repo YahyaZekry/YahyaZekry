@@ -9,12 +9,10 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1200&color=62789c&center=true&width=520&lines=Agentic+AI+Developer;WhatsApp+AI+Agents+%26+n8n+Workflows;Linux+Tools+%26+Android+Apps;Next.js+%26+React+Native)](https://git.io/typing-svg)
 
 **Yahya Zekry** — Agentic AI Developer · Egypt
-Co-founder [**SYNAX**](https://synax.cloud) · Built with bear-like strength, fueled by Monster Energy <img src="./img/monster.png" height="26" align="top" />
+Co-founder [**SYNAX**](https://synax.cloud) · Built with bear-like strength, fueled by: </br>
+<img src="./img/monster.png" width="10%" align="top" />
 
-_"Zero sugar, zero fluff — just code that ships"_
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yahyazekry/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yahyazekry@gmail.com)
+_"Zero sugar, zero fluff, just code that ships"_
 
 </div>
 
@@ -61,18 +59,14 @@ Skills I wrote because I kept doing the same thing by hand. Packaged as installa
 - `vault-check` — broken links, orphaned attachments, duplicate filenames, unrenamed pasted images. Reports, never auto-fixes
 - `kunnasha` — builds a themed كناشة الفوائد: scattered فوائد from across the vault gathered by facet, each traced to its source
 
-## Obsidian Plugins
-
-| Plugin                                                                                 | What it is                                                                                             |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| [AI Vault Assistant](https://github.com/YahyaZekry/obsidian-AI-Vault-Assistant-plugin) | AI spell check, text enhancement, and smart linking. Arabic/RTL, desktop + mobile, pluggable providers |
-| [Mermaid to Excalidraw](https://github.com/YahyaZekry/obsidian-mermaid-to-excalidraw)  | Converts Mermaid code blocks into editable Excalidraw drawings                                         |
-
 ---
 
 <div align="center">
 
-Open to AI automation and agent workflow work · [LinkedIn](https://www.linkedin.com/in/yahyazekry/) · [Email](mailto:yahyazekry@gmail.com)
+Open for collab!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yahyazekry/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yahyazekry@gmail.com)
 
 <sub>🐻⚡</sub>
 
