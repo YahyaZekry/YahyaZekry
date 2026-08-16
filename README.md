@@ -42,6 +42,14 @@ _"One can in, one shipped tool out"_ 🐻
 | [**social-publisher**](https://github.com/YahyaZekry/social-publisher) 📮                         | Text a Telegram bot, it drafts and posts to LinkedIn/Instagram behind a tap-to-approve step                                                                                                                               | n8n              |
 | [**Basecamp for Linux**](https://github.com/YahyaZekry/basecamp-linux) 🖥                         | Unofficial Basecamp desktop client — native notifications, tray badge, full BC5 support                                                                                                                                   | Electron         |
 | [**Odysseus**](https://github.com/YahyaZekry/odysseus) 🏛                                         | My fork of the self-hosted AI workspace — I built the 3-pane webmail with real-time push, the full RSS reader (nested groups, AI summaries, TTS), agent shell/sudo tooling, the theme system, and automated upstream sync | Python · SSE     |
+| [**AI Job Hunt Agent**](https://github.com/YahyaZekry/ai-job-scraper) 🎯                          | Heavily reworked fork — resume-driven role selection, a real preferences/step-flow dashboard, full posting text instead of summaries, a drafter-reviewer apply stage, and a tailored Typst CV per job with an ATS check | Python · Claude  |
+
+## Obsidian Plugins
+
+| Plugin                                                                                 | What it is                                                                                             |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| [AI Vault Assistant](https://github.com/YahyaZekry/obsidian-AI-Vault-Assistant-plugin) | AI spell check, text enhancement, and smart linking. Arabic/RTL, desktop + mobile, pluggable providers |
+| [Mermaid to Excalidraw](https://github.com/YahyaZekry/obsidian-mermaid-to-excalidraw)  | Converts Mermaid code blocks into editable Excalidraw drawings                                         |
 
 ## Claude Code Skills
 
