@@ -18,7 +18,7 @@ _"Zero sugar, zero fluff, just code that ships"_
 
 ---
 
-I build AI agents that talk to real customers, and tools I got tired of not having; Linux utilities, browser extensions, Android apps, Obsidian plugins, AI agent skills.
+I build AI agents that talk to real customers, and tools I got tired of not having; Linux utilities, browser extensions, Android apps, AI agent skills.
 
 `Next.js` · `TypeScript` · `Python` · `Kotlin` · `Bash` · `n8n` · `Claude API` · `Supabase`
 
@@ -45,13 +45,6 @@ _"One can in, one shipped tool out"_ 🐻
 | [**AI Job Hunt Agent**](https://github.com/YahyaZekry/ai-job-scraper) 🎯 | Heavily reworked fork: resume-driven role selection, a real preferences/step-flow dashboard, full posting text instead of summaries, a drafter-reviewer apply stage, and a tailored Typst CV per job with an ATS check | Python · Claude |
 | [**Agora RoundTable**](https://github.com/YahyaZekry/Agora-RoundTable) 🎭 | Claude Code plugin that builds a persona from anyone's real interviews and writings, then lets you talk to them solo or convene several at once to debate a question | Python · Plugin |
 | [**Shamela Linux**](https://github.com/YahyaZekry/shamela-linux) 📚 | Reverse-engineered the frozen Shamela Islamic library app back to source, plus tools to migrate 29,278 legacy books into the Linux build | Python · Qt |
-
-## Obsidian Plugins
-
-| Plugin | What it is |
-| --- | --- |
-| [AI Vault Assistant](https://github.com/YahyaZekry/obsidian-AI-Vault-Assistant-plugin) | AI spell check, text enhancement, and smart linking. Arabic/RTL, desktop + mobile, pluggable providers |
-| [Mermaid to Excalidraw](https://github.com/YahyaZekry/obsidian-mermaid-to-excalidraw) | Converts Mermaid code blocks into editable Excalidraw drawings |
 
 ## Agent Skills
 
