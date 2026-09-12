@@ -42,7 +42,6 @@ My slice of it: the clinic **dashboard and CRM** (Next.js + TypeScript), the **S
 | [**LeadsHive**](https://addons.mozilla.org/en-US/firefox/addon/leadshive-google-maps-scraper/) 🐝 | Firefox extension that scrapes Google Maps results to CSV/Excel/Markdown. No result cap, no account, 100% local | WebExtensions |
 | [**Monk Mode**](https://github.com/YahyaZekry/MonkMode) ⛩ | Android blocker that actually takes you offline. Blocked apps can't open, lose network, and drop their process | Kotlin · Compose |
 | [**Voice Notes Transcriber**](https://github.com/YahyaZekry/voice-notes-transcriber) 🎙 | Voice note in, searchable Obsidian note out. Arabic/English, speaker diarization, fully local on GPU | Python · Whisper |
-| **YAHYA Fitness** 💪 | 7-day functional fitness program as an offline-first PWA + Android app. Per-set logging, rest timers, progress charts, 10 themes, full CI. Private for now | Next.js 16 · Capacitor |
 | [**Aegis Security Suite**](https://github.com/YahyaZekry/aegis-security-suite) 🛡 | Linux security monitoring: behavioral analysis, threat intel, automated response, web dashboard | Bash · Python |
 | [**social-publisher**](https://github.com/YahyaZekry/social-publisher) 📮 | Text a Telegram bot, it drafts and posts to LinkedIn/Instagram behind a tap-to-approve step | n8n |
 | [**Basecamp for Linux**](https://github.com/YahyaZekry/basecamp-linux) 🖥 | Unofficial Basecamp desktop client with native notifications, tray badge, and full BC5 support | Electron |
