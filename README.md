@@ -47,7 +47,8 @@ My slice of it: the clinic **dashboard and CRM** (Next.js + TypeScript), the **S
 | [**Basecamp for Linux**](https://github.com/YahyaZekry/basecamp-linux) 🖥 | Unofficial Basecamp desktop client with native notifications, tray badge, and full BC5 support | Electron |
 | [**Odysseus**](https://github.com/YahyaZekry/odysseus) 🏛 | My fork of the self-hosted AI workspace. I built the 3-pane webmail with real-time push, the full RSS reader (nested groups, AI summaries, TTS), agent shell/sudo tooling, the theme system, and automated upstream sync | Python · SSE |
 | [**AI Job Hunt Agent**](https://github.com/YahyaZekry/job-hunter-agent) 🎯 | Heavily reworked fork: resume-driven role selection, a real preferences/step-flow dashboard, full posting text instead of summaries, a drafter-reviewer apply stage, and a tailored Typst CV per job with an ATS check | Python · Claude |
-| [**Agora RoundTable**](https://github.com/YahyaZekry/Agora-RoundTable) 🎭 | Claude Code plugin that builds a persona from anyone's real interviews and writings, then lets you talk to them solo or convene several at once to debate a question | Python · Plugin |
+| [**Rovyl for Linux**](https://github.com/YahyaZekry/rovyl-linux) 🖱 | Radial launcher for Linux — hold the middle mouse button, aim, release. Ported Rovyl to Wayland and X11 with a C evdev gesture engine, virtual pointer injection, and a full CI build matrix | TypeScript · Electron · C |
+| [**Agora RoundTable**](https://github.com/YahyaZekry/Agora-RoundTable) 🎭 | Plugin that builds a persona from anyone's real interviews and writings, then lets you talk to them solo or convene several at once to debate a question | Python · Plugin |
 | [**Shamela Linux**](https://github.com/YahyaZekry/shamela-linux) 📚 | Reverse-engineered the frozen Shamela Islamic library app back to source, plus tools to migrate 29,278 legacy books into the Linux build | Python · Qt |
 
 ## Open Source
