@@ -1,4 +1,4 @@
-# The Bear Code 🐻
+# Yahya Zekry · The Bear Code 🐻
 
 <div align="center">
   <img src="./img/banner.png" width="60%" style="border-radius: 8px;" />
@@ -41,9 +41,9 @@ My slice of it: the clinic **dashboard and CRM** (Next.js + TypeScript), the **S
 | --- | --- | --- |
 | [**LeadsHive**](https://addons.mozilla.org/en-US/firefox/addon/leadshive-google-maps-scraper/) 🐝 | Firefox extension that scrapes Google Maps results to CSV/Excel/Markdown. No result cap, no account, 100% local | WebExtensions |
 | [**Monk Mode**](https://github.com/YahyaZekry/MonkMode) ⛩ | Android blocker that actually takes you offline. Blocked apps can't open, lose network, and drop their process | Kotlin · Compose |
-| [**Voice Notes Transcriber**](https://github.com/YahyaZekry/voice-notes-transcriber) 🎙 | Voice note in, searchable Obsidian note out. Arabic/English, speaker diarization, fully local on GPU | Python · Whisper |
+| **Voice Notes Transcriber** 🎙 | Voice note in, searchable Obsidian note out. Arabic/English, speaker diarization, fully local on GPU | Python · Whisper |
 | [**Aegis Security Suite**](https://github.com/YahyaZekry/aegis-security-suite) 🛡 | Linux security monitoring: behavioral analysis, threat intel, automated response, web dashboard | Bash · Python |
-| [**social-publisher**](https://github.com/YahyaZekry/social-publisher) 📮 | Text a Telegram bot, it drafts and posts to LinkedIn/Instagram behind a tap-to-approve step | n8n |
+| **social-publisher** 📮 | Text a Telegram bot, it drafts and posts to LinkedIn/Instagram behind a tap-to-approve step | n8n |
 | [**Basecamp for Linux**](https://github.com/YahyaZekry/basecamp-linux) 🖥 | Unofficial Basecamp desktop client with native notifications, tray badge, and full BC5 support | Electron |
 | [**Odysseus**](https://github.com/YahyaZekry/odysseus) 🏛 | My fork of the self-hosted AI workspace. I built the 3-pane webmail with real-time push, the full RSS reader (nested groups, AI summaries, TTS), agent shell/sudo tooling, the theme system, and automated upstream sync | Python · SSE |
 | [**AI Job Hunt Agent**](https://github.com/YahyaZekry/job-hunter-agent) 🎯 | Heavily reworked fork: resume-driven role selection, a real preferences/step-flow dashboard, full posting text instead of summaries, a drafter-reviewer apply stage, and a tailored Typst CV per job with an ATS check | Python · Claude |
