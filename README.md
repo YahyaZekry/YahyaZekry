@@ -9,7 +9,7 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1200&color=62789c&center=true&width=560&lines=Co-founder+%40+SYNAX;Full-stack+Developer;AI+Agents+%26+n8n+Workflows;Linux+Tools+%26+Android+Apps;Next.js+%26+React+Native)](https://git.io/typing-svg)
 
 **Yahya Zekry** · Full-stack developer · Cairo, Egypt
-Co-founder of [**SYNAX**](https://synax.cloud): AI WhatsApp booking and clinic management for clinics in Egypt 🐻
+Co-founder of [**SYNAX**](https://synax.cloud): clinic management with an AI WhatsApp agent, built for clinics in Egypt 🐻
 Built with bear-like strength, fueled by: </br>
 <img src="./img/monster.png" width="10%" align="top" />
 
@@ -29,11 +29,11 @@ _"One can in, one shipped tool out"_ 🐻
 
 ## Building
 
-**[SYNAX](https://synax.cloud)**: AI-powered WhatsApp booking and clinic management. Patients book, confirm, and get reminders 24/7 through a conversational agent in Egyptian Arabic; staff get a dashboard with patient records, calendar sync, and payments. Multi-tenant, offline-capable PWA, n8n as the execution layer.
+**[SYNAX](https://synax.cloud)**: clinic management with an AI WhatsApp agent. The agent answers patients in Egyptian Arabic, books them in and sends reminders. Staff run appointments, patient files, bilingual prescriptions, billing and a walk-in queue from one dashboard, across branches and doctors. Clinics are testing it now.
 
-My slice of it: the clinic **dashboard and CRM** (Next.js + TypeScript), the **Supabase backend** (Postgres schema, row-level security, auth, real-time), and the **n8n workflows** that drive the agent — booking, confirmations, reminders, follow-ups, with Stripe and Google Calendar integrations.
+My part: the whole frontend (Next.js and TypeScript, English and Arabic with right-to-left support), most of the Supabase backend (data model, row-level security per clinic, auth, real-time alerts) and the agent's prompts. I also extended the n8n workflows my co-founder Mostafa built.
 
-`Next.js 16 · Supabase · Prisma · n8n · WhatsApp API`
+`Next.js · TypeScript · Supabase · n8n · WhatsApp API`
 
 ## Shipped
 
@@ -44,7 +44,7 @@ My slice of it: the clinic **dashboard and CRM** (Next.js + TypeScript), the **S
 | [**Basecamp for Linux**](https://github.com/YahyaZekry/basecamp-linux) 🖥 | Unofficial Basecamp desktop client with native notifications, tray badge, and full BC5 support | Electron |
 | [**Odysseus**](https://github.com/YahyaZekry/odysseus) 🏛 | My fork of the self-hosted AI workspace. I built the 3-pane webmail with real-time push, the full RSS reader (nested groups, AI summaries, TTS), agent shell/sudo tooling, the theme system, and automated upstream sync | Python · SSE |
 | [**AI Job Hunt Agent**](https://github.com/YahyaZekry/job-hunter-agent) 🎯 | Heavily reworked fork: resume-driven role selection, a real preferences/step-flow dashboard, full posting text instead of summaries, a drafter-reviewer apply stage, and a tailored Typst CV per job with an ATS check | Python · Claude |
-| [**Rovyl for Linux**](https://github.com/YahyaZekry/rovyl-linux) 🖱 | Radial launcher for Linux — hold the middle mouse button, aim, release. Ported Rovyl to Wayland and X11 with a C evdev gesture engine, virtual pointer injection, and a full CI build matrix | TypeScript · Electron · C |
+| [**Rovyl for Linux**](https://github.com/YahyaZekry/rovyl-linux) 🖱 | Radial launcher for Linux: hold the middle mouse button, aim, release. Ported Rovyl to Wayland and X11 with a C evdev gesture engine, virtual pointer injection, and a full CI build matrix | TypeScript · Electron · C |
 | [**Agora RoundTable**](https://github.com/YahyaZekry/Agora-RoundTable) 🎭 | Plugin that builds a persona from anyone's real interviews and writings, then lets you talk to them solo or convene several at once to debate a question | Python · Plugin |
 | [**Shamela Linux**](https://github.com/YahyaZekry/shamela-linux) 📚 | Reverse-engineered the frozen Shamela Islamic library app back to source, plus tools to migrate 29,278 legacy books into the Linux build | Python · Qt |
 
