@@ -1,4 +1,4 @@
-# Yahya Zekry · The Bear Code 🐻
+# The Bear Code 🐻
 
 <div align="center">
   <img src="./img/banner.png" width="60%" style="border-radius: 8px;" />
@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1200&color=62789c&center=true&width=560&lines=Co-founder+%40+SYNAX;Full-stack+Developer;WhatsApp+AI+Agents+%26+n8n+Workflows;Linux+Tools+%26+Android+Apps;Next.js+%26+React+Native)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Inter&size=20&duration=3000&pause=1200&color=62789c&center=true&width=560&lines=Co-founder+%40+SYNAX;Full-stack+Developer;AI+Agents+%26+n8n+Workflows;Linux+Tools+%26+Android+Apps;Next.js+%26+React+Native)](https://git.io/typing-svg)
 
 **Yahya Zekry** · Full-stack developer · Cairo, Egypt
 Co-founder of [**SYNAX**](https://synax.cloud): AI WhatsApp booking and clinic management for clinics in Egypt 🐻
@@ -19,7 +19,7 @@ _"Zero sugar, zero fluff, just code that ships"_
 
 ---
 
-I build AI WhatsApp agents for clinics, Linux desktop apps, Android utilities, browser extensions, and Claude Code skills. Mostly tools I got tired of not having. And if I fork your repo, it leaves better than it came.
+I build AI agents, Linux desktop apps, Android utilities, browser extensions, and Claude Code skills. Mostly tools I got tired of not having. And if I fork your repo, it leaves better than it came.
 
 `Next.js` · `TypeScript` · `Python` · `Supabase` · `n8n` · `Claude API` · `OpenAI API` · `Kotlin` · `Bash`
 
